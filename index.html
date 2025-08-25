@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Conversão de Temperatura</title>
+</head>
+ 
+<body>
+    <form action="./pages/Fahrenheit.php" method="get">
+    <h1>Conversão de Temperatura</h1>
+ 
+    <div>
+        <label for="temperatura">Digite a temperatura</label>
+        <input type="text" name="temperatura" id="temperatura" required>
+    </div>
+ 
+    <div>
+        <label for="tipo">Escolha a conversão:</label>
+        <select name="tipo" id="tipo">
+            <option value="c2f">Celsius → Fahrenheit</option>
+            <option value="f2c">Fahrenheit → Celsius</option>
+        </select>
+    </div>
+ 
+    <input type="submit" value="Converter" id="submit">
+</form>
+ 
+</body>
+ 
+</html>
